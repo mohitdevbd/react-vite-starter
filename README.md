@@ -4,6 +4,21 @@
 
 A minimal React and TypeScript starter with a stateful counter and Vite hot module replacement.
 
+[**Live preview ↗**](https://mohitdevbd.github.io/mohitdevbd/react-vite-starter/) &nbsp; · &nbsp; [**Case study**](https://mohitdevbd.github.io/mohitdevbd/react-vite-starter/case/) &nbsp; · &nbsp; [All projects](https://mohitdevbd.github.io/mohitdevbd/)
+
+[![React + Vite Starter — desktop and mobile screenshots](https://raw.githubusercontent.com/mohitdevbd/mohitdevbd/47fb55887fa94fe7d5e511b644cbcfc7dd968c1a/docs/screens/react-vite-starter.jpg)](https://mohitdevbd.github.io/mohitdevbd/react-vite-starter/)
+
+## Case study · Checking a React development setup
+
+**The challenge**  
+Before adding application features, a developer needs a quick way to confirm that rendering, state updates and the build pipeline work together.
+
+**Design decisions**  
+I kept the entry point and counter component small so an interaction can be traced from a button click to the rendered value.
+
+**What you can verify**  
+Click the counter twice in the hosted build and check for a value of 2. To test hot module replacement, run the development server locally and edit the heading.
+
 ## Test the development loop
 
 1. Click the counter a few times to change the component state.
